@@ -28,7 +28,7 @@
   <text x="22" y="142" class="label">Followers</text>
   <text x="458" y="142" text-anchor="end" class="value">2</text>
   <text x="22" y="166" class="label">Current Streak</text>
-  <text x="458" y="166" text-anchor="end" class="value">1 day</text>
+  <text x="458" y="166" text-anchor="end" class="value">0 days</text>
   <text x="22" y="190" class="label">Longest Streak</text>
   <text x="458" y="190" text-anchor="end" class="value">2 days</text>
   <line x1="22" y1="208" x2="458" y2="208" stroke="#1e293b" stroke-width="1"/>
